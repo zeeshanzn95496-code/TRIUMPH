@@ -16,6 +16,7 @@ vehicle-showroom/
 │           ├── ModelDetail.jsx# Full model detail page (specs + equipment)
 │           ├── About.jsx      # "Under construction" page
 │           ├── Contact.jsx    # Showroom info cards + enquiry form
+│           ├── Footer.jsx      # Slim copyright bar (reusable)
 │           └── images/        # Bike photos & Triumph logo
 │   └── public/
 │       ├── audio/rocketgt.wav  # Exhaust sound (lazy-loaded, not bundled)
@@ -51,7 +52,7 @@ npm run preview  # preview production build
 | `home`    | Navbar → Home / logo       | Hero (Rocket 3 GT), About, Anatomy specs |
 | `about`   | Navbar → About             | "Under construction" animated page       |
 | `contact` | Navbar → Contact           | Showroom info cards + enquiry form        |
-| `models`  | Navbar → Models            | Product card grid (Speed 400, Scrambler 400X, T4) |
+| `models`  | Navbar → Models            | Product card grid (Speed 400, Scrambler 400X, T4, Thruxton 400, Bonneville T40) |
 | `model`   | Click a model card         | Full detail page for that model          |
 | —         | "Book Test Ride" buttons   | Modal form (name, phone, date, dealer)   |
 

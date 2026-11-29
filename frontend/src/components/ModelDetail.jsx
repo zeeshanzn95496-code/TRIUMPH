@@ -95,6 +95,55 @@ const DETAIL_SPECS = {
       "Stainless steel twin-skin exhaust",
     ],
   },
+  "scrambler-400xc": {
+    detailedSpecs: [
+      {
+        category: "Engine & Transmission",
+        items: [
+          { label: "Type", val: "Liquid-cooled, 4-valve, DOHC single-cylinder" },
+          { label: "Capacity", val: "398.15 cc" },
+          { label: "Bore x Stroke", val: "89.0 mm x 64.0 mm" },
+          { label: "Compression", val: "12:1" },
+          { label: "Fuel System", val: "Bosch EFI with ride-by-wire throttle" },
+          { label: "Exhaust", val: "Stainless twin-skin header with steel silencer" },
+          { label: "Final Drive", val: "X-ring chain" },
+          { label: "Clutch", val: "Wet, multi-plate, slip & assist" },
+          { label: "Gearbox", val: "6-speed" },
+        ],
+      },
+      {
+        category: "Chassis & Dimensions",
+        items: [
+          { label: "Frame", val: "Hybrid spine/perimeter tubular steel, bolt-on rear subframe" },
+          { label: "Front Wheel", val: "Spoked 19 x 2.5 in" },
+          { label: "Rear Wheel", val: "Spoked 17 x 3.5 in" },
+          { label: "Front Tyre", val: "100/90-19" },
+          { label: "Rear Tyre", val: "140/80-17" },
+          { label: "Front Suspension", val: "43mm upside-down Big Piston forks, 150mm travel" },
+          { label: "Rear Suspension", val: "Gas monoshock RSU, preload adjustable, 150mm travel" },
+          { label: "Front Brakes", val: "320mm fixed disc, 4-piston radial caliper, ABS" },
+          { label: "Rear Brakes", val: "230mm fixed disc, ByBre floating caliper, ABS" },
+          { label: "Seat Height", val: "790 mm" },
+          { label: "Wheelbase", val: "1,418 mm" },
+          { label: "Fuel Capacity", val: "13 Litres" },
+          { label: "Wet Weight", val: "180 kg" },
+        ],
+      },
+    ],
+    equipment: [
+      "Analogue speedometer with integrated multi-function LCD screen",
+      "Switchable traction control",
+      "Ride-by-wire electronic throttle",
+      "Wet multi-plate slip & assist clutch",
+      "Dual-channel ABS with 320mm front disc",
+      "High-mounted front mudguard",
+      "Classic scrambler ergonomics with wide handlebars",
+      "Spoked 19-inch front / 17-inch rear wheels",
+      "100/90-19 front and 140/80-17 rear tubeless tyres",
+      "Brushed aluminium panels with classic brown leather seat",
+      "Stainless steel twin-skin exhaust",
+    ],
+  },
   "thruxton-400": {
     detailedSpecs: [
       {
