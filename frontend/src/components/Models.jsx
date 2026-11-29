@@ -65,7 +65,7 @@ export const MODELS = [
     image: Thruxton,
   },
   {
-    id: "Bonneville-t40",
+    id: "bonneville-t40",
     brand: "Triumph Motorcycles",
     name: "Triumph Bonneville T40 — 2025 Edition",
     badge: "Newly launched",
