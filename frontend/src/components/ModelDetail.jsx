@@ -144,6 +144,54 @@ const DETAIL_SPECS = {
       "Stainless steel twin-skin exhaust",
     ],
   },
+  "tracker-400": {
+    detailedSpecs: [
+      {
+        category: "Engine & Transmission",
+        items: [
+          { label: "Type", val: "Liquid-cooled, 4-valve, DOHC single-cylinder" },
+          { label: "Capacity", val: "398.15 cc" },
+          { label: "Bore x Stroke", val: "89.0 mm x 64.0 mm" },
+          { label: "Compression", val: "12:1" },
+          { label: "Fuel System", val: "Bosch EFI with ride-by-wire throttle" },
+          { label: "Exhaust", val: "Stainless twin-skin header with steel silencer" },
+          { label: "Final Drive", val: "X-ring chain" },
+          { label: "Clutch", val: "Wet, multi-plate, slip & assist" },
+          { label: "Gearbox", val: "6-speed" },
+        ],
+      },
+      {
+        category: "Chassis & Dimensions",
+        items: [
+          { label: "Frame", val: "Hybrid spine/perimeter tubular steel, bolt-on rear subframe" },
+          { label: "Front Wheel", val: "Cast aluminium 19 x 2.5 in" },
+          { label: "Rear Wheel", val: "Cast aluminium 17 x 3.5 in" },
+          { label: "Front Tyre", val: "110/80-19" },
+          { label: "Rear Tyre", val: "150/70-17" },
+          { label: "Front Suspension", val: "43mm upside-down Big Piston forks, 150mm travel" },
+          { label: "Rear Suspension", val: "Gas monoshock RSU, preload adjustable, 150mm travel" },
+          { label: "Front Brakes", val: "320mm fixed disc, 4-piston radial caliper, ABS" },
+          { label: "Rear Brakes", val: "230mm fixed disc, ByBre floating caliper, ABS" },
+          { label: "Seat Height", val: "800 mm" },
+          { label: "Wheelbase", val: "1,418 mm" },
+          { label: "Fuel Capacity", val: "13 Litres" },
+          { label: "Wet Weight", val: "178 kg" },
+        ],
+      },
+    ],
+    equipment: [
+      "Analogue speedometer with integrated multi-function LCD screen",
+      "Switchable traction control",
+      "Ride-by-wire electronic throttle",
+      "Wet multi-plate slip & assist clutch",
+      "Dual-channel ABS with 320mm front disc",
+      "High-mounted front mudguard",
+      "Upright adventure ergonomics with wide handlebars",
+      "19-inch front / 17-inch rear cast alloy wheels",
+      "110/80-19 front and 150/70-17 rear tubeless tyres",
+      "Stainless steel twin-skin exhaust",
+    ],
+  },
   "thruxton-400": {
     detailedSpecs: [
       {
