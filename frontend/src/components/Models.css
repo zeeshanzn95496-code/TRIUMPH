@@ -305,7 +305,22 @@
   background: #f7ca00;
 }
 .model-card:hover {
-  transform: scale(1.05);
+  animation: spin 2s ;
+  transform: scale(1.2);
+  z-index: 2;
+  animation-iteration-count: 1;
+}
+@keyframes spin {
+  from{
+    transform:scale(0.5) rotatey(0deg);
+  }
+  to{
+    transform:scale(0.8) rotatey(180deg);
+  }
+  to{
+    transform:scale(1.2) rotatey(360deg);
+  }
+  
 }
  
 .model-card__placeholder {
