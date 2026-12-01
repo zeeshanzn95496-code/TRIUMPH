@@ -107,15 +107,51 @@
 
 /* ---- Product Card (Amazon-style) ---- */
 
+@property --card-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
 .model-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   cursor: pointer;
   background: #141419;
-  border: 1px solid rgba(201, 162, 39, 0.35);
+  border: 2px solid rgba(201, 162, 39, 0.4);
   border-radius: 1rem;
   overflow: hidden;
  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.model-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(
+    from var(--card-angle),
+    transparent 0%,
+    rgba(201, 162, 39, 0.15) 10%,
+    #e8c85a 18%,
+    #fff3c4 22%,
+    #e8c85a 26%,
+    rgba(201, 162, 39, 0.15) 34%,
+    transparent 95%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  animation: card-border-run 4s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes card-border-run {
+  to { --card-angle: 360deg; }
 }
 
 .model-card:hover {
