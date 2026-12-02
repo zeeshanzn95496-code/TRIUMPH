@@ -119,9 +119,10 @@
   flex-direction: column;
   cursor: pointer;
   background: #141419;
-  border: 2px solid rgba(201, 162, 39, 0.4);
+  border: 3px solid rgba(201, 162, 39, 0.45);
   border-radius: 1rem;
   overflow: hidden;
+ box-shadow: 0 0 14px rgba(201, 162, 39, 0.18), 0 8px 30px rgba(0, 0, 0, 0.5);
  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -130,7 +131,7 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  padding: 2px;
+  padding: 3px;
   background: conic-gradient(
     from var(--card-angle),
     transparent 0%,
@@ -148,6 +149,7 @@
   animation: card-border-run 4s linear infinite;
   pointer-events: none;
   z-index: 1;
+  filter: drop-shadow(0 0 6px rgba(232, 200, 90, 0.9));
 }
 
 @keyframes card-border-run {
@@ -157,7 +159,7 @@
 .model-card:hover {
   transform: translateY(-4px);
   border-color: rgba(201, 162, 39, 0.9);
-  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.6), 0 0 20px rgba(201, 162, 39, 0.15);
+  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.6), 0 0 28px rgba(201, 162, 39, 0.35), 0 0 60px rgba(201, 162, 39, 0.12);
 }
 
 .model-card__image {
