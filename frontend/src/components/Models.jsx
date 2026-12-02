@@ -106,6 +106,20 @@ export const MODELS = [
     tag: "398cc Single • 40 PS • Classic Roadster • ABS",
     image: T40,
   },
+  {
+    id: "speed-twin",
+    brand: "Triumph Motorcycles",
+    name: "Triumph Speed Twin — 2025 Edition",
+    badge: "Modern classic",
+    rating: 4.8,
+    reviews: "2,310",
+    price: "$8,995",
+    mrp: "$9,800",
+    discount: "9% off",
+    emi: "EMI from $390/mo",
+    tag: "649cc Parallel Twin • 64 PS • Neo-Retro Roadster • ABS",
+    image: speed400,
+  },
 ];
 
 function Stars({ rating }) {

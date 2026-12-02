@@ -326,6 +326,51 @@ const DETAIL_SPECS = {
       "110/70 R17 front and 150/60 R17 rear tyres",
     ],
   },
+  "speed-twin": {
+    detailedSpecs: [
+      {
+        category: "Engine & Transmission",
+        items: [
+          { label: "Type", val: "Liquid-cooled, 4-valve, DOHC 270° parallel twin" },
+          { label: "Capacity", val: "649 cc" },
+          { label: "Bore x Stroke", val: "78.0 mm x 68.0 mm" },
+          { label: "Compression", val: "11.5:1" },
+          { label: "Fuel System", val: "Bosch EFI with ride-by-wire throttle" },
+          { label: "Exhaust", val: "Stainless steel 2-into-2-into-1-into-2 with twin silencers" },
+          { label: "Final Drive", val: "X-ring chain" },
+          { label: "Clutch", val: "Wet, multi-plate, slip & assist" },
+          { label: "Gearbox", val: "6-speed" },
+        ],
+      },
+      {
+        category: "Chassis & Dimensions",
+        items: [
+          { label: "Frame", val: "Tubular steel cradle" },
+          { label: "Front Wheel", val: "Cast aluminium 17 x 3 in" },
+          { label: "Rear Wheel", val: "Cast aluminium 17 x 4 in" },
+          { label: "Front Suspension", val: "41mm telescopic forks, 130mm travel" },
+          { label: "Rear Suspension", val: "Twin gas shocks, preload adjustable, 120mm travel" },
+          { label: "Front Brakes", val: "310mm fixed disc, 2-piston caliper, ABS" },
+          { label: "Rear Brakes", val: "220mm fixed disc, ByBre caliper, ABS" },
+          { label: "Seat Height", val: "790 mm" },
+          { label: "Wheelbase", val: "1,415 mm" },
+          { label: "Fuel Capacity", val: "16 Litres" },
+          { label: "Wet Weight", val: "209 kg" },
+        ],
+      },
+    ],
+    equipment: [
+      "Full LED lighting with cornering lights",
+      "Semi-digital instrument cluster with My Triumph connectivity",
+      "Ride-by-wire electronic throttle",
+      "Wet multi-plate slip & assist clutch",
+      "Dual-channel ABS",
+      "Keyless ignition",
+      "USB charging port",
+      "17-inch cast alloy wheels",
+      "110/70 R17 front and 150/60 R17 rear tubeless tyres",
+    ],
+  },
 };
 
 function Stars({ rating }) {
