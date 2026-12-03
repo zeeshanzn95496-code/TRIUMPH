@@ -577,7 +577,7 @@ function App() {
         />
       )}
 
-      {(page === "home" || page === "contact") && <Footer />}
+      {(page === "home" || page === "contact" || page === "models") && <Footer />}
       </div>
 
       {/* 6. VIP Test Ride Booking Modal */} 

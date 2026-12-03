@@ -5,7 +5,6 @@ import speed400 from"./images/speed400.webp"
 import T40 from "./images/Triumph_Bonneville_T40.jpeg"
 import Thruxton from "./images/thruxton400.avif"
 import T4 from "./images/t4.jpg"
-import Footer from "./Footer";
 
 export const MODELS = [
   {
@@ -224,7 +223,6 @@ function ProductCard({ model, onTestRide, onSelect }) {
 
 function Models({ onTestRide, onSelect, onBack }) {
   return (
-    <>
     <section className="models-section" id="models">
       {onBack && (
         <div className="models-section__topbar">
@@ -251,8 +249,6 @@ function Models({ onTestRide, onSelect, onBack }) {
         ))}
       </div>
     </section>
-    <Footer />
-    </>
   );
 }
 
