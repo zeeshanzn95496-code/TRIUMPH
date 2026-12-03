@@ -371,6 +371,51 @@ const DETAIL_SPECS = {
       "110/70 R17 front and 150/60 R17 rear tubeless tyres",
     ],
   },
+  "trident-660": {
+    detailedSpecs: [
+      {
+        category: "Engine & Transmission",
+        items: [
+          { label: "Type", val: "Liquid-cooled, 4-valve, DOHC 12-valve inline triple" },
+          { label: "Capacity", val: "660 cc" },
+          { label: "Bore x Stroke", val: "74.55 mm x 50.55 mm" },
+          { label: "Compression", val: "11.2:1" },
+          { label: "Fuel System", val: "Bosch EFI with ride-by-wire throttle" },
+          { label: "Exhaust", val: "Stainless steel 3-into-1-into-2 with twin silencers" },
+          { label: "Final Drive", val: "X-ring chain" },
+          { label: "Clutch", val: "Wet, multi-plate, slip & assist" },
+          { label: "Gearbox", val: "6-speed" },
+        ],
+      },
+      {
+        category: "Chassis & Dimensions",
+        items: [
+          { label: "Frame", val: "Steel perimeter frame with aluminium subframe" },
+          { label: "Front Wheel", val: "Cast aluminium 17 x 3.5 in" },
+          { label: "Rear Wheel", val: "Cast aluminium 17 x 5.5 in" },
+          { label: "Front Suspension", val: "Showa 41mm upside-down forks, 140mm travel" },
+          { label: "Rear Suspension", val: "Showa monoshock, preload adjustable, 134mm travel" },
+          { label: "Front Brakes", val: "310mm fixed disc, 2-piston sliding caliper, ABS" },
+          { label: "Rear Brakes", val: "230mm fixed disc, ByBre floating caliper, ABS" },
+          { label: "Seat Height", val: "805 mm" },
+          { label: "Wheelbase", val: "1,401 mm" },
+          { label: "Fuel Capacity", val: "14 Litres" },
+          { label: "Wet Weight", val: "188 kg" },
+        ],
+      },
+    ],
+    equipment: [
+      "Full LED lighting with cornering lights",
+      "TFT colour display with My Triumph connectivity",
+      "Ride-by-wire electronic throttle",
+      "Wet multi-plate slip & assist clutch",
+      "Dual-channel ABS with cornering ABS",
+      "Keyless ignition",
+      "USB charging port",
+      "17-inch cast alloy wheels",
+      "120/70 R17 front and 180/55 R17 rear tubeless tyres",
+    ],
+  },
 };
 
 function Stars({ rating }) {

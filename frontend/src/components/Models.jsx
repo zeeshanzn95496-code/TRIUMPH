@@ -120,6 +120,20 @@ export const MODELS = [
     tag: "649cc Parallel Twin • 64 PS • Neo-Retro Roadster • ABS",
     image: speed400,
   },
+  {
+    id: "trident-660",
+    brand: "Triumph Motorcycles",
+    name: "Triumph Trident 660 — 2025 Edition",
+    badge: "Street fighter",
+    rating: 4.7,
+    reviews: "1,540",
+    price: "$7,995",
+    mrp: "$8,700",
+    discount: "9% off",
+    emi: "EMI from $345/mo",
+    tag: "660cc Triple • 80 PS • Naked • ABS",
+    image: speed400,
+  },
 ];
 
 function Stars({ rating }) {
