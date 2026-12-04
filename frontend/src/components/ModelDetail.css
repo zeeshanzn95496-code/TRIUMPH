@@ -383,6 +383,7 @@
   align-content: center;
 }
 
-.model-detail__related-grid .model-card::before {
+.model-detail__related-grid:hover {
   animation: none;
+  animation-iteration-count: 0;
 }

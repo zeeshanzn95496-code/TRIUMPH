@@ -539,7 +539,7 @@ function ModelDetail({ model, onBack, onTestRide, onSelect }) {
         <h2 className="model-detail__related-title">You may also like</h2>
         <div className="model-detail__related-grid">
           {MODELS.filter((m) => m.id !== model.id)
-            .slice(0, 2)
+            .slice(0, 4)
             .map((m) => (
               <ProductCard
                 key={m.id}

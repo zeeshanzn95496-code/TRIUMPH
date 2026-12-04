@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Star, StarHalf, Truck, BadgeCheck, ChevronRight, ArrowLeft, Bike } from "lucide-react";
 import "./Models.css";
 import scramblerImg from"./images/scrambler.jpg";
@@ -221,7 +222,23 @@ export function ProductCard({ model, onTestRide, onSelect }) {
   );
 }
 
+const CATEGORIES = ["all", "Single", "Twin", "Triple"];
+
+const priceValue = (p) => parseInt(String(p).replace(/[^0-9]/g, ""), 10) || 0;
+
 function Models({ onTestRide, onSelect, onBack }) {
+  const [category, setCategory] = useState("all");
+  const [sortBy, setSortBy] = useState("featured");
+
+  const visibleModels = MODELS
+    .filter((m) => category === "all" || m.tag.includes(category))
+    .sort((a, b) => {
+      if (sortBy === "price-asc") return priceValue(a.price) - priceValue(b.price);
+      if (sortBy === "price-desc") return priceValue(b.price) - priceValue(a.price);
+      if (sortBy === "rating") return b.rating - a.rating;
+      return 0;
+    });
+
   return (
     <section className="models-section" id="models">
       {onBack && (
@@ -238,8 +255,33 @@ function Models({ onTestRide, onSelect, onBack }) {
         <h2 className="models-section__title">Ride The class</h2>
       </div>
 
+      <div className="models-section__toolbar">
+        <div className="models-section__filters">
+          {CATEGORIES.map((cat) => (
+            <button
+              key={cat}
+              className={`models-section__chip ${category === cat ? "models-section__chip--active" : ""}`}
+              onClick={() => setCategory(cat)}
+            >
+              {cat === "all" ? "All Models" : `${cat}-Cylinder`}
+            </button>
+          ))}
+        </div>
+        <select
+          className="models-section__sort"
+          value={sortBy}
+          onChange={(e) => setSortBy(e.target.value)}
+          aria-label="Sort models"
+        >
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+
       <div className="models-section__grid">
-        {MODELS.map((model) => (
+        {visibleModels.map((model) => (
           <ProductCard
             key={model.id}
             model={model}
