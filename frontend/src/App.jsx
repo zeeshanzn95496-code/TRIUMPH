@@ -574,6 +574,7 @@ function App() {
             window.scrollTo({ top: 0 });
           }}
           onTestRide={() => setIsTestRideModalOpen(true)}
+          onSelect={openModel}
         />
       )}
 

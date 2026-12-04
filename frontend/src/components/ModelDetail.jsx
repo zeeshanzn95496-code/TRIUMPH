@@ -1,6 +1,7 @@
 import { ArrowLeft, Star, StarHalf, Truck, BadgeCheck, ChevronRight, CheckCircle2 } from "lucide-react";
 import "./ModelDetail.css";
 import Footer from "./Footer";
+import { MODELS, ProductCard } from "./Models";
 
 const DETAIL_SPECS = {
   "speed-400": {
@@ -434,7 +435,7 @@ function Stars({ rating }) {
   );
 }
 
-function ModelDetail({ model, onBack, onTestRide }) {
+function ModelDetail({ model, onBack, onTestRide, onSelect }) {
   const detail = DETAIL_SPECS[model.id] || { detailedSpecs: [], equipment: [] };
 
   return (
@@ -534,6 +535,21 @@ function ModelDetail({ model, onBack, onTestRide }) {
           to learn more.
         </p>
       )}
+      <div className="model-detail__related">
+        <h2 className="model-detail__related-title">You may also like</h2>
+        <div className="model-detail__related-grid">
+          {MODELS.filter((m) => m.id !== model.id)
+            .slice(0, 2)
+            .map((m) => (
+              <ProductCard
+                key={m.id}
+                model={m}
+                onTestRide={onTestRide}
+                onSelect={onSelect}
+              />
+            ))}
+        </div>
+      </div>
       <Footer className="model-detail__footer" />
     </div>
   );

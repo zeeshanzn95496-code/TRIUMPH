@@ -362,3 +362,20 @@
   justify-content: center;
   text-align: center;
 }
+
+.model-detail__related {
+  margin-top: 4rem;
+}
+
+.model-detail__related-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+}
+
+.model-detail__related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}

@@ -151,7 +151,7 @@ function Stars({ rating }) {
   );
 }
 
-function ProductCard({ model, onTestRide, onSelect }) {
+export function ProductCard({ model, onTestRide, onSelect }) {
   return (
     <div className="model-card" onClick={() => onSelect?.(model)} role="button" tabIndex={0}
       onKeyDown={(e) => e.key === "Enter" && onSelect?.(model)}
