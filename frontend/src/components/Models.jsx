@@ -222,22 +222,17 @@ export function ProductCard({ model, onTestRide, onSelect }) {
   );
 }
 
-const CATEGORIES = ["all", "Single", "Twin", "Triple"];
-
 const priceValue = (p) => parseInt(String(p).replace(/[^0-9]/g, ""), 10) || 0;
 
 function Models({ onTestRide, onSelect, onBack }) {
-  const [category, setCategory] = useState("all");
   const [sortBy, setSortBy] = useState("featured");
 
-  const visibleModels = MODELS
-    .filter((m) => category === "all" || m.tag.includes(category))
-    .sort((a, b) => {
-      if (sortBy === "price-asc") return priceValue(a.price) - priceValue(b.price);
-      if (sortBy === "price-desc") return priceValue(b.price) - priceValue(a.price);
-      if (sortBy === "rating") return b.rating - a.rating;
-      return 0;
-    });
+  const visibleModels = [...MODELS].sort((a, b) => {
+    if (sortBy === "price-asc") return priceValue(a.price) - priceValue(b.price);
+    if (sortBy === "price-desc") return priceValue(b.price) - priceValue(a.price);
+    if (sortBy === "rating") return b.rating - a.rating;
+    return 0;
+  });
 
   return (
     <section className="models-section" id="models">
@@ -256,17 +251,6 @@ function Models({ onTestRide, onSelect, onBack }) {
       </div>
 
       <div className="models-section__toolbar">
-        <div className="models-section__filters">
-          {CATEGORIES.map((cat) => (
-            <button
-              key={cat}
-              className={`models-section__chip ${category === cat ? "models-section__chip--active" : ""}`}
-              onClick={() => setCategory(cat)}
-            >
-              {cat === "all" ? "All Models" : `${cat}-Cylinder`}
-            </button>
-          ))}
-        </div>
         <select
           className="models-section__sort"
           value={sortBy}
