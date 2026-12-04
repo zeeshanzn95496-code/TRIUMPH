@@ -357,7 +357,8 @@
 }
 
 .model-detail__footer > div {
-  margin-top: 3rem;
+
+  margin-top: 4rem;
   align-items: center;
   justify-content: center;
   text-align: center;
@@ -371,11 +372,17 @@
   font-size: 1.5rem;
   font-weight: 800;
   color: #ffffff;
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  margin-top:1rem ;
 }
 
 .model-detail__related-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 1.5rem;
+  align-content: center;
+}
+
+.model-detail__related-grid .model-card::before {
+  animation: none;
 }
