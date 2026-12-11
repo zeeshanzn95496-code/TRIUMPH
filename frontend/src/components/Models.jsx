@@ -148,6 +148,20 @@ export const MODELS = [
     tag: "765cc Triple • 128 PS • Naked • ABS",
     image: speed400,
   },
+  {
+    id: "thruxton-1200",
+    brand: "Triumph Motorcycles",
+    name: "Triumph Thruxton 1200 — 2025 Edition",
+    badge: "Big twin bobber",
+    rating: 4.8,
+    reviews: "1,860",
+    price: "$11,995",
+    mrp: "$12,900",
+    discount: "9% off",
+    emi: "EMI from $520/mo",
+    tag: "1200cc Parallel Twin • 103 PS • Bobber • ABS",
+    image: Thruxton,
+  },
 ];
 
 function Stars({ rating }) {

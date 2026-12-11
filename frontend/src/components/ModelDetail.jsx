@@ -462,6 +462,51 @@ const DETAIL_SPECS = {
       "120/70 R17 front and 180/55 R17 rear tubeless tyres",
     ],
   },
+  "thruxton-1200": {
+    detailedSpecs: [
+      {
+        category: "Engine & Transmission",
+        items: [
+          { label: "Type", val: "Liquid-cooled, 4-valve, SOHC 270° parallel twin" },
+          { label: "Capacity", val: "1200 cc" },
+          { label: "Bore x Stroke", val: "97.6 mm x 80.0 mm" },
+          { label: "Compression", val: "11.0:1" },
+          { label: "Fuel System", val: "Bosch EFI with ride-by-wire throttle" },
+          { label: "Exhaust", val: "Stainless steel 2-into-2-into-1-into-2 with twin silencers" },
+          { label: "Final Drive", val: "X-ring chain" },
+          { label: "Clutch", val: "Wet, multi-plate, slip & assist" },
+          { label: "Gearbox", val: "6-speed" },
+        ],
+      },
+      {
+        category: "Chassis & Dimensions",
+        items: [
+          { label: "Frame", val: "Steel cradle with aluminium subframe" },
+          { label: "Front Wheel", val: "Cast aluminium 17 x 3.5 in" },
+          { label: "Rear Wheel", val: "Cast aluminium 17 x 5.5 in" },
+          { label: "Front Suspension", val: "43mm upside-down Big Piston forks, 120mm travel" },
+          { label: "Rear Suspension", val: "Twin gas shocks, preload adjustable, 120mm travel" },
+          { label: "Front Brakes", val: "310mm fixed disc, 2-piston caliper, ABS" },
+          { label: "Rear Brakes", val: "220mm fixed disc, ByBre caliper, ABS" },
+          { label: "Seat Height", val: "765 mm" },
+          { label: "Wheelbase", val: "1,445 mm" },
+          { label: "Fuel Capacity", val: "14.5 Litres" },
+          { label: "Wet Weight", val: "226 kg" },
+        ],
+      },
+    ],
+    equipment: [
+      "Full LED lighting",
+      "Semi-digital instrument cluster with My Triumph connectivity",
+      "Ride-by-wire electronic throttle",
+      "Wet multi-plate slip & assist clutch",
+      "Dual-channel ABS",
+      "Keyless ignition",
+      "Low-slung bobber ergonomics with pulled-back bars",
+      "17-inch cast alloy wheels",
+      "Stainless steel twin exhaust",
+    ],
+  },
 };
 
 function Stars({ rating }) {
