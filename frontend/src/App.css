@@ -137,3 +137,132 @@ text-transform: uppercase;
   outline-offset: 3px;
   border-radius: 4px;
 }
+
+/* ---- Test Ride Modal ---- */
+
+.test-ride-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.test-ride-modal {
+  background: #101117;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  max-width: 32rem;
+  width: 100%;
+  padding: 1.5rem;
+  position: relative;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+@media (min-width: 640px) {
+  .test-ride-modal { padding: 2rem; }
+}
+
+.test-ride-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: #a1a1aa;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0.25rem;
+}
+
+.test-ride-close:hover { color: #ffffff; }
+
+@media (min-width: 640px) {
+  .test-ride-close { top: 1.5rem; right: 1.5rem; }
+}
+
+.test-ride-success { text-align: center; padding: 2rem 0; }
+
+.test-ride-success-icon {
+  color: #34d399;
+  margin: 0 auto 1rem;
+}
+
+.test-ride-title {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.test-ride-text {
+  font-size: 0.875rem;
+  color: #a1a1aa;
+  line-height: 1.625;
+}
+
+@media (min-width: 640px) {
+  .test-ride-text { font-size: 0.875rem; }
+}
+
+.test-ride-eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #a1a1aa;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.test-ride-subtitle {
+  font-size: 0.75rem;
+  color: #a1a1aa;
+  margin-bottom: 1.5rem;
+}
+
+.test-ride-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #a1a1aa;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.test-ride-input {
+  width: 100%;
+  background: #090a0d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.5rem;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  color: #ffffff;
+  transition: border-color 0.15s ease;
+}
+
+.test-ride-input::placeholder { color: #52525b; }
+.test-ride-input:focus { outline: none; border-color: #ffffff; }
+
+.test-ride-submit {
+  width: 100%;
+  padding: 0.75rem 0;
+  margin-top: 0.5rem;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  color: #000000;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: background 0.15s ease;
+}
+
+.test-ride-submit:hover { background: #e4e4e7; }

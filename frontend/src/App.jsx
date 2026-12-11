@@ -452,7 +452,7 @@ function App() {
                       <h3 className="text-base sm:text-lg font-bold text-white mb-2 leading-snug">
                         {pillar.title}
                       </h3>
-                      <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                      <p className="test-ride-text">
                         {pillar.desc}
                       </p>
                     </div>
@@ -583,29 +583,29 @@ function App() {
 
       {/* 6. VIP Test Ride Booking Modal */} 
       {isTestRideModalOpen && (
-        <div className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
-          <div className="bg-[#101117] border border-white/10 rounded-2xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+        <div className="test-ride-overlay">
+          <div className="test-ride-modal">
             <button
               onClick={() => {
                 setIsTestRideModalOpen(false);
                 setTestRideBooked(false);
               }}
-              className="absolute top-4 right-4 sm:top-6 sm:right-6 text-zinc-400 hover:text-white cursor-pointer"
+              className="test-ride-close"
               aria-label="Close modal"
             >
               <X size={20} />
             </button>
 
             {testRideBooked ? (
-              <div className="text-center py-8">
+              <div className="test-ride-success">
                 <CheckCircle2
                   size={50}
-                  className="text-emerald-400 mx-auto mb-4"
+                  className="test-ride-success-icon"
                 />
-                <h3 className="text-2xl font-black text-white mb-2">
+                <h3 className="test-ride-title">
                   Session Confirmed
                 </h3>
-                <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                <p className="test-ride-text">
                   Our showroom manager will contact you within 2 business hours
                   to finalize your private test ride for the{" "}
                   <strong className="text-white">{FLAGSHIP.name}</strong>.
@@ -613,13 +613,13 @@ function App() {
               </div>
             ) : (
               <div>
-                <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-zinc-400 block mb-1">
+                <span className="test-ride-eyebrow">
                   Exclusive Invitation
                 </span>
                 <h3 className="text-2xl font-black text-white mb-1">
                   Schedule A VIP Test Ride
                 </h3>
-                <p className="text-xs text-zinc-400 mb-6">
+                <p className="test-ride-subtitle">
                   Selected Model:{" "}
                   <strong className="text-white">{FLAGSHIP.name}</strong> (
                   {currentColor.name})
@@ -627,46 +627,46 @@ function App() {
 
                 <form onSubmit={handleTestRideSubmit} className="space-y-4">
                   <div>
-                    <label className="text-[10px] uppercase tracking-wider text-zinc-400 block mb-1">
+                    <label className="test-ride-label">
                       Full Name
                     </label>
                     <input
                       type="text" 
                       required
                       placeholder="Alex Morgan"
-                      className="w-full bg-[#090a0d] border border-white/10 rounded-lg px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-white transition-colors"
+                      className="test-ride-input"
                     />
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="text-[10px] uppercase tracking-wider text-zinc-400 block mb-1">
+                      <label className="test-ride-label">
                         Phone Number
                       </label>
                       <input
                         type="tel"
                         required
                         placeholder="+1 (555) 000-0000"
-                        className="w-full bg-[#090a0d] border border-white/10 rounded-lg px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-white transition-colors"
+                        className="test-ride-input"
                       />
                     </div>
                     <div>
-                      <label className="text-[10px] uppercase tracking-wider text-zinc-400 block mb-1">
+                      <label className="test-ride-label">
                         Preferred Date
                       </label>
                       <input
                         type="date"
                         required
-                        className="w-full bg-[#090a0d] border border-white/10 rounded-lg px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-white transition-colors"
+                        className="test-ride-input"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="text-[10px] uppercase tracking-wider text-zinc-400 block mb-1">
+                    <label className="test-ride-label">
                       Dealership Location
                     </label>
-                    <select className="w-full bg-[#090a0d] border border-white/10 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-white transition-colors">
+                    <select className="test-ride-input">
                       <option>Hinckley Flagship Experience Center (UK)</option>
                       <option>London Mayfair Triumph Studio</option>
                       <option>New York Metro Pavilion</option>
@@ -676,7 +676,7 @@ function App() {
 
                   <button
                     type="submit"
-                    className="w-full py-3 mt-2 rounded-lg bg-white text-black font-extrabold text-xs tracking-[0.16em] uppercase hover:bg-zinc-200 transition-colors shadow-lg cursor-pointer"
+                    className="test-ride-submit"
                   >
                     Confirm VIP Reservation
                   </button>
