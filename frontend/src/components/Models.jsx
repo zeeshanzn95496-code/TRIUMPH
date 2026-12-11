@@ -134,6 +134,20 @@ export const MODELS = [
     tag: "660cc Triple • 80 PS • Naked • ABS",
     image: speed400,
   },
+  {
+    id: "street-triple-765",
+    brand: "Triumph Motorcycles",
+    name: "Triumph Street Triple 765 — 2025 Edition",
+    badge: "Supersport street",
+    rating: 4.8,
+    reviews: "3,420",
+    price: "$9,995",
+    mrp: "$10,800",
+    discount: "9% off",
+    emi: "EMI from $435/mo",
+    tag: "765cc Triple • 128 PS • Naked • ABS",
+    image: speed400,
+  },
 ];
 
 function Stars({ rating }) {
