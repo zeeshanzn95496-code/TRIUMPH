@@ -364,11 +364,11 @@
   text-align: center;
 }
 
-.model-detail__related {
+.related-models {
   margin-top: 4rem;
 }
 
-.model-detail__related-title {
+.related-title {
   font-size: 1.5rem;
   font-weight: 800;
   color: #ffffff;
@@ -376,14 +376,18 @@
   margin-top:1rem ;
 }
 
-.model-detail__related-grid {
+.related-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 1.5rem;
   align-content: center;
 }
 
-.model-detail__related-grid:hover {
+.related-grid:hover {
   animation: none;
   animation-iteration-count: 0;
+}
+
+.related-grid .model-card::before {
+  animation: none;
 }

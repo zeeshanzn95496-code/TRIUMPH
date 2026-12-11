@@ -580,9 +580,9 @@ function ModelDetail({ model, onBack, onTestRide, onSelect }) {
           to learn more.
         </p>
       )}
-      <div className="model-detail__related">
-        <h2 className="model-detail__related-title">You may also like</h2>
-        <div className="model-detail__related-grid">
+      <div className="related-models">
+        <h2 className="related-title">You may also like</h2>
+        <div className="related-grid">
           {MODELS.filter((m) => m.id !== model.id)
             .slice(0, 4)
             .map((m) => (
