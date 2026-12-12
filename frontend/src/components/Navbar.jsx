@@ -90,13 +90,9 @@ function Navbar({ onOpenTestRide, onNavigate, currentPage = "home", modelName })
 
   return (
     <nav
-      className={`nav-gold top-0 left-0 right-0 z-40 h-20 transition-all duration-300 ${
-        hidden ? "-translate-y-full" : "translate-y-0"
-      } ${
-        isScrolled
-          ? "bg-[#090a0d]/95 backdrop-blur-md border-b border-white/10 shadow-[0_10px_30px_rgba(0,0,0,0.8)]"
-          : "bg-gradient-to-b from-black/90 via-[#0b0c10]/70 to-transparent backdrop-blur-sm border-b border-white/4"
-      }`}
+      className={`site-nav nav-gold ${
+        hidden ? "site-nav--hidden" : "site-nav--visible"
+      } ${isScrolled ? "site-nav--scrolled" : "site-nav--top"}`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between">
         {/* Brand Logo */}
