@@ -90,7 +90,7 @@ function Navbar({ onOpenTestRide, onNavigate, currentPage = "home", modelName })
 
   return (
     <nav
-      className={` top-0 left-0 right-0 z-40 h-20 transition-all duration-300 ${
+      className={`nav-gold top-0 left-0 right-0 z-40 h-20 transition-all duration-300 ${
         hidden ? "-translate-y-full" : "translate-y-0"
       } ${
         isScrolled

@@ -71,3 +71,44 @@ body.nav-menu-open .page-fade {
   pointer-events: none;
   transition: filter 0.3s ease;
 }
+
+/* Golden running border (same effect as model cards) */
+
+@property --nav-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.nav-gold {
+  position: relative;
+}
+
+.nav-gold::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  background: conic-gradient(
+    from var(--nav-angle),
+    transparent 0%,
+    rgba(201, 162, 39, 0.15) 10%,
+    #e8c85a 18%,
+    #fff3c4 22%,
+    #e8c85a 26%,
+    rgba(201, 162, 39, 0.15) 34%,
+    transparent 45%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  animation: nav-border-run 4s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+  filter: drop-shadow(0 0 6px rgba(232, 200, 90, 0.9));
+}
+
+@keyframes nav-border-run {
+  to { --nav-angle: 360deg; }
+}
