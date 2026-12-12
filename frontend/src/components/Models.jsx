@@ -180,6 +180,14 @@ function Stars({ rating }) {
   );
 }
 
+function badgeClass(badge) {
+  const b = badge.toLowerCase();
+  if (b.includes("new")) return "model-card__badge--new";
+  if (b.includes("best")) return "model-card__badge--best";
+  if (b === "starting") return "model-card__badge--starting";
+  return "";
+}
+
 export function ProductCard({ model, onTestRide, onSelect }) {
   return (
     <div className="model-card" onClick={() => onSelect?.(model)} role="button" tabIndex={0}
@@ -194,7 +202,7 @@ export function ProductCard({ model, onTestRide, onSelect }) {
             <Bike size={64} strokeWidth={1} />
           </div>
         )}
-        <span className="model-card__badge">{model.badge}</span>
+        <span className={`model-card__badge ${badgeClass(model.badge)}`}>{model.badge}</span>
       </div>
 
       {/* Body */}

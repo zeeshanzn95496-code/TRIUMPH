@@ -210,6 +210,21 @@
   border-radius: 0.125rem;
 }
 
+.model-card__badge--new {
+  background: #34d399;
+  color: #052e1b;
+}
+
+.model-card__badge--best {
+  background: #c9a227;
+  color: #1a1405;
+}
+
+.model-card__badge--starting {
+  background: #60a5fa;
+  color: #0a1a33;
+}
+
 .model-card__body {
   padding: 1.25rem;
   display: flex;
@@ -370,10 +385,6 @@
   color: #3f3f46;
 }
  
-.model-card__badge {
-  position: absolute;
-  top: 0.75rem;
-}
 /* ---- Toolbar: filters + sort ---- */
 
 .models-section__toolbar {
