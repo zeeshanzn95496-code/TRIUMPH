@@ -136,7 +136,7 @@ body.nav-menu-open .page-fade {
   animation: nav-border-run 4s linear infinite;
   pointer-events: none;
   z-index: 1;
-  filter: drop-shadow(0 0 6px rgba(232, 200, 90, 0.9));
+  filter: drop-shadow(0 0 3px rgba(232, 200, 90, 0.45));
 }
 
 @keyframes nav-border-run {
