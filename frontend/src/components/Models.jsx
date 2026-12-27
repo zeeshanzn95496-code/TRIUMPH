@@ -6,7 +6,10 @@ import speed400 from"./images/speed400.webp"
 import T40 from "./images/Triumph_Bonneville_T40.jpeg"
 import Thruxton from "./images/thruxton400.avif"
 import T4 from "./images/t4.jpg"
-
+import trident from "./images/trident660.avif"
+import speed1200 from "./images/speedtwin.jpg"
+import street765 from "./images/streettriple.jpg"
+import thruxton1200 from "./images/thruxton1200.jpg"
 export const MODELS = [
   {
     id: "speed-400",
@@ -118,7 +121,7 @@ export const MODELS = [
     discount: "9% off",
     emi: "EMI from $390/mo",
     tag: "649cc Parallel Twin • 64 PS • Neo-Retro Roadster • ABS",
-    image: speed400,
+    image: speed1200,
   },
   {
     id: "trident-660",
@@ -132,7 +135,7 @@ export const MODELS = [
     discount: "9% off",
     emi: "EMI from $345/mo",
     tag: "660cc Triple • 80 PS • Naked • ABS",
-    image: speed400,
+    image: trident,
   },
   {
     id: "street-triple-765",
@@ -146,7 +149,7 @@ export const MODELS = [
     discount: "9% off",
     emi: "EMI from $435/mo",
     tag: "765cc Triple • 128 PS • Naked • ABS",
-    image: speed400,
+    image:street765,
   },
   {
     id: "thruxton-1200",
@@ -160,7 +163,7 @@ export const MODELS = [
     discount: "9% off",
     emi: "EMI from $520/mo",
     tag: "1200cc Parallel Twin • 103 PS • Bobber • ABS",
-    image: Thruxton,
+    image: thruxton1200,
   },
 ];
 
