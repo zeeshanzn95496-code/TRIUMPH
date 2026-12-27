@@ -1,4 +1,5 @@
-import { ArrowLeft, Star, StarHalf, Truck, BadgeCheck, ChevronRight, CheckCircle2 } from "lucide-react";
+import { useState } from "react";
+import { ArrowLeft, Star, StarHalf, Truck, BadgeCheck, ChevronRight, ChevronLeft, CheckCircle2 } from "lucide-react";
 import "./ModelDetail.css";
 import Footer from "./Footer";
 import { MODELS, ProductCard } from "./Models";
@@ -527,6 +528,12 @@ function Stars({ rating }) {
 
 function ModelDetail({ model, onBack, onTestRide, onSelect }) {
   const detail = DETAIL_SPECS[model.id] || { detailedSpecs: [], equipment: [] };
+  const images = model.images?.length ? model.images : model.image ? [model.image] : [];
+  const [imgIndex, setImgIndex] = useState(0);
+
+  const prevImage = () =>
+    setImgIndex((i) => (i - 1 + images.length) % images.length);
+  const nextImage = () => setImgIndex((i) => (i + 1) % images.length);
 
   return (
     <div className="model-detail">
@@ -541,7 +548,50 @@ function ModelDetail({ model, onBack, onTestRide, onSelect }) {
       {/* Hero */}
       <div className="model-detail__hero">
         <div className="model-detail__image">
-          <img src={model.image} alt={model.name} />
+          {images.length > 0 && (
+            <div className="model-detail__carousel">
+              <div
+                className="model-detail__carousel-track"
+                style={{ transform: `translateX(-${imgIndex * 100}%)` }}
+              >
+                {images.map((src, i) => (
+                  <img key={i} src={src} alt={`${model.name} ${i + 1}`} />
+                ))}
+              </div>
+
+              {images.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    className="model-detail__carousel-btn model-detail__carousel-btn--prev"
+                    onClick={prevImage}
+                    aria-label="Previous image"
+                  >
+                    <ChevronLeft size={20} />
+                  </button>
+                  <button
+                    type="button"
+                    className="model-detail__carousel-btn model-detail__carousel-btn--next"
+                    onClick={nextImage}
+                    aria-label="Next image"
+                  >
+                    <ChevronRight size={20} />
+                  </button>
+                  <div className="model-detail__carousel-dots">
+                    {images.map((_, i) => (
+                      <button
+                        key={i}
+                        type="button"
+                        className={`model-detail__carousel-dot${i === imgIndex ? " is-active" : ""}`}
+                        onClick={() => setImgIndex(i)}
+                        aria-label={`Go to image ${i + 1}`}
+                      />
+                    ))}
+                  </div>
+                </>
+              )}
+            </div>
+          )}
         </div>
 
         <div className="model-detail__info">
