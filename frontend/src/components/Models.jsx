@@ -24,6 +24,7 @@ export const MODELS = [
     emi: "EMI from $229/mo",
     tag: "398cc Single • 40 PS • 6-Speed • ABS",
     image:speed400,
+    images: [speed400, scramblerImg,speed1200,street765,thruxton1200], // demo: replace scramblerImg with real Speed 400 photos
   },
   {
     id: "scrambler-400X",
