@@ -1,5 +1,4 @@
 import { useState, useRef, useEffect } from "react";
-import Snowfall from "react-snowfall";
 import Navbar from "./components/Navbar";
 import Models from "./components/Models";
 import ModelDetail from "./components/ModelDetail";
@@ -245,14 +244,7 @@ function App() {
 
   return (
     <div className="min-h-screen bg-[#07080a] text-zinc-100 font-sans antialiased selection:bg-white selection:text-black">
-      <Snowfall
-        snowflakeCount={150}
-        color="rgba(255, 255, 255, 0.85)"
-        radius={[1, 3.5]}
-        speed={[1, 3]}
-        wind={[-0.5, 1]}
-        style={{ position: "fixed", inset: 0, zIndex: 1 }}
-      />
+      
       {/* 1. Global Fixed Premium Navbar */}
       <Navbar
         onOpenTestRide={() => setIsTestRideModalOpen(true)}
